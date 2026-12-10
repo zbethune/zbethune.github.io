@@ -10,7 +10,7 @@ slug: /research
 
 ### ***Published Papers***
 
--  "__Inflation and Unemployment in the Long Run Revisited__" (2026), joint with Michael Choi, Sebastien Lotz, and Guillaume Rocheteau. <span style="color: blue"> ***accepted at the Economic Journal*** </span>
+-  "__Inflation and Unemployment in the Long Run Revisited__" (2026), joint with Michael Choi, Sebastien Lotz, and Guillaume Rocheteau. <span style="color: blue"> ***The Economic Journal*** </span>
 > <a href="./assets/pdfs/BCLR_June26.pdf" target="_blank" rel="noopener noreferrer">[Working paper version]</a>
 
 -  "__Unemployment and the Distribution of Liquidity__" (2023), joint with Guillaume Rocheteau. <span style="color: blue"> ***Journal of Political Economy: Macroeconomics*** </span>
