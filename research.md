@@ -63,17 +63,19 @@ slug: /research
 <a href="./assets/pdfs/BSY_May25.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a> <br> <a style="color: #a80f0f"> </a>
 
 -  "__Consumer Search, Market Power, and the Distributional Effects of Inflation__", joint with Shihan Shen.
-<a href="./assets/pdfs/market_power_inflation_071426.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a> <br> <a style="color: #a80f0f"> </a>
+<a href="./assets/pdfs/market_power_inflation_071426.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a> <br> 
+<a style="color: #0b0e73" href="https://www.youtube.com/live/8UhbAe3BOoc?si=IrAIk0Ho5W5ogLDL&t=341" target="_blank" rel="noopener noreferrer">[NBER SI Micro & Macro Models presentation]</a>
+<p style="margin-bottom:.70cm;"></p> 
+
+- "__Optimal Central Bank Balance Sheets with Incomplete Markets__"
+<a href="./assets/pdfs/optimal_balance_sheets_122026.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a> <br> <a style="color: #a80f0f"> </a>
 
 <br />
 
 
 ### ***Work in Progress***
 
-
-- "__Optimal Central Bank Balance Sheets with Incomplete Markets__"
-
--  "__A Theory of Money and Banking__", joint with Thomas Brzustowski and Bruno Sultanum
+<!-- -  "__A Theory of Money and Banking__", joint with Thomas Brzustowski and Bruno Sultanum -->
 
 - "__Monetary Policy Implementation and Treasury Market Liquidity__", joint with Nicole Fleskes
 
